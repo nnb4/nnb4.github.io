@@ -1,1 +1,580 @@
+<!DOCTYPE html>
+<html lang="vi">
+<head>
+    <meta charset="UTF-8">
+    <meta name="viewport" content="width=device-width, initial-scale=1.0">
+    <title>Đếm Ngược Tết Nguyên Đán 2027 - Đinh Mùi</title>
+    <link rel="icon" href="https://files.catbox.moe/2v7ygb.png" type="image/png">
+    <meta name="description" content="Trang web đếm ngược thời gian đến Tết Nguyên Đán Đinh Mùi 2027. Cùng chơi game dân gian Bầu Cua, Lô Tô, Đố Vui và Nối Chữ ngày Tết ngay trên trình duyệt!">
+    <meta name="keywords" content="đếm ngược tết 2027, tết đinh mùi, đếm ngược ngày tết, game ngày tết, bầu cua tôm cá, lô tô tết, bao nhiêu ngày nữa đến tết, đếm ngược tết">
+    <meta name="google-site-verification" content="H1XZFRNqMs8huCOIgJO6yi8H-rh-lfe2-m8x03XY_p8" />
+    <link rel="canonical" href="https://www.demnguoctet.lovestoblog.com/" />
+    <script type="application/ld+json">
+    {
+      "@context" : "https://schema.org",
+      "@type" : "WebSite",
+      "name" : "Đếm Ngược Tết 2027",
+      "alternateName" : "Tết Nguyên Đán 2027",
+      "url" : "https://www.demnguoctet.lovestoblog.com/"
+    }
+    </script>
 
+    <meta property="og:site_name" content="Đếm Ngược Tết 2027">
+    <meta property="og:title" content="Đếm Ngược Tết Nguyên Đán 2027 - Xuân Đinh Mùi">
+    <meta property="og:description" content="Cùng đếm ngược thời gian đến Tết 2027 và trải nghiệm các trò chơi dân gian thú vị ngay tại đây!">
+    <meta property="og:image" content="https://files.catbox.moe/eh1ql5.jpeg">
+    <meta property="og:url" content="https://www.demnguoctet.lovestoblog.com/">
+    <meta property="og:type" content="website">
+
+    <link rel="preconnect" href="https://fonts.googleapis.com">
+    <link rel="preconnect" href="https://fonts.gstatic.com" crossorigin>
+    <link href="https://fonts.googleapis.com/css2?family=Nunito:wght@400;700;900&family=Pacifico&display=swap" rel="stylesheet">
+    <link rel="stylesheet" href="https://cdnjs.cloudflare.com/ajax/libs/font-awesome/6.5.1/css/all.min.css">
+    <script src="https://cdn.jsdelivr.net/npm/fireworks-js@2.10.7/dist/index.umd.js"></script>
+
+    <script async src="https://www.googletagmanager.com/gtag/js?id=G-6JT7ENLQMV"></script>
+    <script>
+      window.dataLayer = window.dataLayer || [];
+      function gtag(){dataLayer.push(arguments);}
+      gtag('js', new Date());
+      gtag('config', 'G-6JT7ENLQMV');
+    </script>
+    <script>(function(w,d,s,l,i){w[l]=w[l]||[];w[l].push({'gtm.start':
+    new Date().getTime(),event:'gtm.js'});var f=d.getElementsByTagName(s)[0],
+    j=d.createElement(s),dl=l!='dataLayer'?'&l='+l:'';j.async=true;j.src=
+    'https://www.googletagmanager.com/gtm.js?id='+i+dl;f.parentNode.insertBefore(j,f);
+    })(window,document,'script','dataLayer','GTM-NRWDSGZ9');</script>
+
+    <style>
+        :root {
+            --primary-red: #d32f2f;
+            --gradient-red: linear-gradient(135deg, #D31027 0%, #EA384D 100%);
+            --gold-gradient: linear-gradient(135deg, #FDC830 0%, #F37335 100%);
+            --accent-color: #FDC830;
+            --bg-overlay: rgba(20, 5, 5, 0.55);
+            --lowram-bg: linear-gradient(160deg, #5a0b0b 0%, #1f0303 100%);
+            --glass-bg: rgba(255, 255, 255, 0.14);
+            --glass-border: rgba(255, 255, 255, 0.25);
+            --lvl-easy: #27ae60; --lvl-medium: #2980b9; --lvl-hard: #d35400; --lvl-super: #c0392b; --lvl-extreme: #8e44ad;
+        }
+
+        * { margin: 0; padding: 0; box-sizing: border-box; }
+
+        body {
+            background-color: #2b0606;
+            font-family: 'Nunito', sans-serif;
+            color: #fff;
+            min-height: 100vh;
+            display: flex;
+            flex-direction: column;
+            align-items: center;
+            overflow-x: hidden;
+            padding: clamp(20px, 4vw, 40px) clamp(10px, 3vw, 18px);
+        }
+
+        #bg-layer {
+            position: fixed;
+            inset: 0;
+            background: url('https://files.catbox.moe/eh1ql5.jpeg') center/cover no-repeat;
+            z-index: 0;
+            pointer-events: none;
+        }
+        #bg-layer::after {
+            content: '';
+            position: absolute;
+            inset: 0;
+            background: radial-gradient(circle, rgba(0,0,0,0.25) 0%, var(--bg-overlay) 100%);
+            transition: background 0.3s ease;
+        }
+
+        #fireworks-container { position: fixed; top: 0; left: 0; width: 100%; height: 100%; z-index: 1; pointer-events: none; }
+
+        .main-wrapper { position: relative; z-index: 10; width: 100%; max-width: 820px; display: flex; flex-direction: column; gap: clamp(28px, 5vw, 45px); }
+
+        .glass-card {
+            position: relative;
+            background: var(--glass-bg);
+            backdrop-filter: blur(6px);
+            -webkit-backdrop-filter: blur(6px);
+            border: 1px solid var(--glass-border);
+            border-radius: clamp(20px, 4vw, 30px);
+            padding: clamp(35px, 6vw, 50px) clamp(15px, 4vw, 30px);
+            text-align: center;
+            box-shadow: 0 8px 24px rgba(0, 0, 0, 0.35);
+        }
+
+        .theme-corner-btn {
+            position: absolute;
+            top: clamp(12px, 2.5vw, 20px);
+            right: clamp(12px, 2.5vw, 20px);
+            width: 44px;
+            height: 44px;
+            border-radius: 50%;
+            border: 1px solid var(--glass-border);
+            background: rgba(0, 0, 0, 0.35);
+            color: var(--accent-color);
+            font-size: 1.2rem;
+            cursor: pointer;
+            display: flex;
+            align-items: center;
+            justify-content: center;
+            transition: transform 0.2s, background 0.2s;
+            z-index: 5;
+        }
+        .theme-corner-btn:hover { background: var(--gold-gradient); color: #000; transform: scale(1.08); }
+
+        .subtitle { font-size: clamp(0.85rem, 2.5vw, 1.15rem); text-transform: uppercase; letter-spacing: clamp(1.5px, 0.6vw, 4px); color: var(--accent-color); font-weight: 700; margin-bottom: 8px; padding: 0 36px; }
+        .title {
+            font-family: 'Pacifico', cursive;
+            font-size: clamp(2.1rem, 7vw, 4rem);
+            background: var(--gold-gradient);
+            -webkit-background-clip: text;
+            -webkit-text-fill-color: transparent;
+            margin-bottom: 6px;
+            line-height: 1.45;
+            padding: 4px 8px 18px 8px;
+        }
+
+        .date-info-box {
+            background: rgba(253, 246, 238, 0.96);
+            border: 3px solid var(--accent-color);
+            border-radius: 20px;
+            padding: clamp(14px, 3vw, 20px) clamp(15px, 4vw, 30px);
+            margin: 0 auto clamp(20px, 4vw, 35px) auto;
+            color: #555;
+            font-weight: 700;
+            font-size: clamp(0.92rem, 2.5vw, 1.1rem);
+            max-width: 96%;
+            box-shadow: 0 8px 20px rgba(0,0,0,0.25);
+        }
+        .date-info-box .tet-text-bold {
+            color: var(--primary-red);
+            font-size: clamp(1.8rem, 6vw, 3rem);
+            font-weight: 900;
+            display: block;
+            margin: 8px 0;
+            text-transform: uppercase;
+            letter-spacing: 2px;
+            line-height: 1.1;
+        }
+
+        .countdown {
+            display: grid;
+            grid-template-columns: repeat(4, 1fr);
+            gap: clamp(8px, 2.5vw, 20px);
+            max-width: 650px;
+            margin: 0 auto;
+        }
+        .time-box {
+            background: rgba(0, 0, 0, 0.52);
+            border: 1px solid var(--accent-color);
+            border-radius: clamp(14px, 3vw, 20px);
+            padding: clamp(12px, 2.5vw, 20px) 6px;
+            transition: transform 0.2s;
+        }
+        .time-box:hover { transform: scale(1.03); }
+        .time-box span { display: block; font-size: clamp(1.7rem, 5.5vw, 3.4rem); font-weight: 900; color: #fff; line-height: 1; }
+        .time-box .label { font-size: clamp(0.7rem, 2vw, 1rem); text-transform: uppercase; letter-spacing: 1.5px; color: var(--accent-color); margin-top: 8px; font-weight: 700; }
+
+        .controls { margin-top: clamp(24px, 4vw, 38px); display: flex; justify-content: center; gap: clamp(10px, 2.5vw, 18px); align-items: center; flex-wrap: wrap; }
+        .btn { background: rgba(255,255,255,0.12); border: 1px solid var(--glass-border); color: #fff; width: clamp(48px, 10vw, 58px); height: clamp(48px, 10vw, 58px); border-radius: 50%; font-size: 1.35rem; cursor: pointer; transition: all 0.2s ease; display: flex; align-items: center; justify-content: center; }
+        .btn:hover { background: var(--gold-gradient); color: #000; transform: translateY(-3px); }
+        .tiktok-btn { background: rgba(255,255,255,0.12); border: 1px solid var(--glass-border); color: #fff; padding: 0 22px; height: clamp(48px, 10vw, 58px); border-radius: 30px; font-size: clamp(0.95rem, 2.5vw, 1.15rem); font-weight: 700; font-family: 'Nunito', sans-serif; text-decoration: none; cursor: pointer; transition: all 0.2s ease; display: flex; align-items: center; justify-content: center; gap: 8px; }
+        .tiktok-btn:hover { background: var(--gold-gradient); color: #000; transform: translateY(-3px); }
+
+        .games-title { font-family: 'Pacifico', cursive; font-size: clamp(1.9rem, 6vw, 3rem); text-align: center; color: var(--accent-color); text-shadow: 0 3px 8px rgba(0,0,0,0.45); margin-bottom: clamp(18px, 3vw, 28px); }
+        .game-card { background: rgba(255, 255, 255, 0.97); border-radius: clamp(18px, 3vw, 25px); padding: clamp(18px, 4vw, 32px); color: #2c3e50; box-shadow: 0 10px 25px rgba(0,0,0,0.28); margin-bottom: clamp(20px, 4vw, 28px); }
+        .game-card-header { display: flex; justify-content: space-between; align-items: center; gap: 10px; border-bottom: 2px dashed #ddd; padding-bottom: 12px; margin-bottom: 15px; flex-wrap: wrap; }
+        .game-card-header h4 { font-size: clamp(1.25rem, 3.8vw, 1.75rem); color: var(--primary-red); display: flex; align-items: center; gap: 8px; margin: 0; }
+        .game-card > h4 { font-size: clamp(1.25rem, 3.8vw, 1.75rem); color: var(--primary-red); margin-bottom: 15px; border-bottom: 2px dashed #ddd; padding-bottom: 12px; display: flex; align-items: center; gap: 8px; }
+        .game-card p { font-size: clamp(0.95rem, 2.5vw, 1.08rem); color: #444; line-height: 1.55; margin-bottom: 18px; }
+        .game-interaction-area { text-align: center; display: flex; flex-wrap: wrap; justify-content: center; gap: 12px; }
+        .game-button { background: var(--primary-red); color: white; border: none; border-radius: 50px; padding: clamp(10px, 2.5vw, 13px) clamp(20px, 4vw, 28px); font-family: 'Nunito', sans-serif; font-weight: 800; font-size: clamp(0.95rem, 2.5vw, 1.08rem); cursor: pointer; transition: 0.2s; display: inline-flex; align-items: center; justify-content: center; gap: 6px; }
+        .game-button:hover { filter: brightness(1.08); transform: translateY(-2px); }
+        .game-button:disabled { opacity: 0.65; cursor: not-allowed; transform: none; }
+        .reset-button { background: #7f8c8d; }
+        .game-result-area { font-size: clamp(2rem, 6vw, 3rem); margin-top: 15px; background: #f8f9fa; padding: 14px; border-radius: 15px; width: 100%; color: var(--primary-red); font-weight: 900; border: 2px solid #eee; display: flex; justify-content: center; gap: 15px; min-height: 82px; align-items: center; }
+
+        .mini-pill-btn { background: #fff8e1; color: var(--primary-red); border: 1.5px solid var(--primary-red); border-radius: 50px; padding: 6px 14px; font-family: 'Nunito', sans-serif; font-weight: 800; font-size: 0.88rem; cursor: pointer; transition: 0.2s; }
+        .mini-pill-btn:hover, .mini-pill-btn.active { background: var(--primary-red); color: #fff; }
+
+        .quiz-top-controls { display: flex; justify-content: space-between; align-items: center; flex-wrap: wrap; gap: 10px; margin-bottom: 12px; background: #f8f9fa; padding: 10px 14px; border-radius: 12px; border: 1px solid #eee; }
+        .quiz-header { display: flex; justify-content: space-between; align-items: center; margin-bottom: 10px; flex-wrap: wrap; gap: 8px; }
+        .quiz-score { font-weight: 900; color: var(--primary-red); font-size: clamp(1rem, 2.8vw, 1.15rem); }
+        .quiz-timer-badge { background: #fff3cd; color: #b7791f; border: 1.5px solid #f6ad55; padding: 4px 12px; border-radius: 20px; font-weight: 900; font-size: 0.92rem; }
+        .quiz-timer-badge.urgent { background: #fed7d7; color: #c53030; border-color: #fc8181; }
+        .quiz-progress-bar { width: 100%; height: 8px; background: #eee; border-radius: 10px; margin-bottom: 18px; overflow: hidden; }
+        .quiz-progress-fill { height: 100%; width: 0%; background: var(--gold-gradient); transition: width 0.3s; }
+        .difficulty-badge { display: inline-block; padding: 5px 12px; border-radius: 20px; font-size: 0.85rem; font-weight: 800; color: white; margin-bottom: 12px; }
+        .diff-easy { background: var(--lvl-easy); } .diff-medium { background: var(--lvl-medium); } .diff-hard { background: var(--lvl-hard); } .diff-super { background: var(--lvl-super); } .diff-extreme { background: var(--lvl-extreme); }
+        #quiz-question { font-size: clamp(1.05rem, 3vw, 1.25rem); font-weight: 800; margin-bottom: 16px; line-height: 1.45; }
+        .quiz-options { display: flex; flex-direction: column; gap: 10px; }
+        .quiz-option-btn { background: #fff; border: 2px solid #ddd; border-radius: 12px; padding: 12px 14px; text-align: left; font-family: 'Nunito', sans-serif; font-size: clamp(0.95rem, 2.6vw, 1.05rem); font-weight: 700; cursor: pointer; transition: 0.15s; color: #2c3e50; }
+        .quiz-option-btn:hover:not(:disabled) { background: #fff8e1; border-color: var(--accent-color); }
+        .quiz-option-btn.correct { background: #d4edda !important; color: #155724 !important; border-color: #28a745 !important; }
+        .quiz-option-btn.wrong { background: #f8d7da !important; color: #721c24 !important; border-color: #dc3545 !important; }
+        .feedback-correct { color: #27ae60; font-size: 1.15rem; font-weight: 800; }
+        .feedback-wrong { color: #e74c3c; font-size: 1.15rem; font-weight: 800; }
+        .feedback-explain { font-weight: 600; font-size: 0.95rem; color: #444; background: #fffde7; padding: 12px; border-radius: 10px; border-left: 4px solid var(--accent-color); margin-top: 10px; display: block; line-height: 1.5; }
+
+        .leaderboard-box { background: #fafafa; border: 2px solid #eee; border-radius: 15px; padding: 15px; margin-bottom: 15px; }
+        .lb-row { display: flex; justify-content: space-between; align-items: center; padding: 10px 12px; border-bottom: 1px solid #eee; font-size: 0.95rem; gap: 8px; }
+        .lb-row:last-child { border-bottom: none; }
+        .lb-rank { font-weight: 900; min-width: 32px; color: var(--primary-red); }
+        .lb-name { font-weight: 700; flex: 1; overflow: hidden; text-overflow: ellipsis; white-space: nowrap; }
+        .lb-score { font-weight: 900; color: #d35400; }
+
+        .word-timer-badge {
+            background: #fff3e0;
+            color: var(--primary-red);
+            border: 2px solid var(--primary-red);
+            border-radius: 12px;
+            padding: 5px 14px;
+            font-weight: 900;
+            font-size: clamp(0.95rem, 2.8vw, 1.1rem);
+            min-width: 96px;
+            text-align: center;
+            transition: background 0.2s, transform 0.2s;
+        }
+        .word-timer-badge.bonus-flash { background: #d4edda; border-color: #28a745; color: #155724; transform: scale(1.08); }
+        .word-timer-badge.urgent { background: #f8d7da; border-color: #dc3545; color: #721c24; }
+
+        .word-setup-panel {
+            background: #f9f9f9;
+            border: 2px dashed #ddd;
+            border-radius: 16px;
+            padding: clamp(16px, 3vw, 24px);
+            text-align: center;
+        }
+        .time-preset-group { display: flex; justify-content: center; flex-wrap: wrap; gap: 10px; margin: 14px 0; }
+        .time-preset-btn { background: #fff; border: 2px solid #ccc; color: #444; padding: 8px 16px; border-radius: 50px; font-family: 'Nunito', sans-serif; font-weight: 700; cursor: pointer; transition: 0.2s; }
+        .time-preset-btn.selected { border-color: var(--primary-red); background: var(--primary-red); color: #fff; }
+
+        .word-chain-box { background: #f9f9f9; border: 2px solid #eee; border-radius: 15px; padding: 14px; height: 240px; overflow-y: auto; display: flex; flex-direction: column; gap: 10px; margin-bottom: 14px; }
+        .chat-msg { padding: 9px 14px; border-radius: 14px; max-width: 85%; font-size: clamp(0.92rem, 2.5vw, 1.02rem); word-break: break-word; }
+        .chat-bot { background: #e3f2fd; align-self: flex-start; }
+        .chat-user { background: #ffebee; align-self: flex-end; }
+        .chat-system { background: #e8f5e9; color: #2e7d32; align-self: center; font-size: 0.85rem; font-weight: 700; padding: 5px 12px; border-radius: 20px; }
+
+        .topic-btn { background: #fff; border: 1.5px solid var(--primary-red); color: var(--primary-red); padding: 7px 14px; border-radius: 20px; cursor: pointer; font-weight: 700; font-family: 'Nunito', sans-serif; font-size: 0.92rem; transition: 0.2s; }
+        .topic-btn.selected { background: var(--primary-red); color: #fff; }
+        .word-input-row { display: flex; gap: 8px; align-items: center; }
+        .word-input { flex: 1; min-width: 0; padding: 11px 16px; border-radius: 50px; border: 2px solid #ddd; font-family: 'Nunito', sans-serif; font-size: 1rem; outline: none; }
+        .word-input:focus { border-color: var(--primary-red); }
+
+        .app-modal {
+            position: fixed; top: 50%; left: 50%; transform: translate(-50%, -50%) scale(0.95);
+            background: #fff; width: 92%; max-width: 400px; max-height: 90vh; overflow-y: auto;
+            padding: 26px 20px; border-radius: 26px; box-shadow: 0 20px 50px rgba(0,0,0,0.45);
+            z-index: 5000; opacity: 0; pointer-events: none; transition: opacity 0.2s, transform 0.2s; text-align: center; color: #333;
+        }
+        .app-modal.active { opacity: 1; pointer-events: auto; transform: translate(-50%, -50%) scale(1); }
+        #modal-overlay { position: fixed; inset: 0; background: rgba(0,0,0,0.68); z-index: 4999; opacity: 0; pointer-events: none; transition: opacity 0.2s; }
+        #modal-overlay.active { opacity: 1; pointer-events: auto; }
+
+        .player-controls { display: flex; justify-content: space-between; align-items: center; padding: 0 8px; margin-top: 16px; }
+        .ctrl-btn { background: none; border: none; color: #aaa; font-size: 1.25rem; cursor: pointer; width: 42px; height: 42px; display: flex; justify-content: center; align-items: center; border-radius: 50%; transition: 0.2s; }
+        .ctrl-btn:hover { color: #444; background: #f3f3f3; }
+        .ctrl-btn.active { color: #fff !important; background: var(--primary-red) !important; }
+        .play-pause-btn { width: 62px; height: 62px; background: var(--gradient-red); color: white; border-radius: 50%; font-size: 1.7rem; display: flex; justify-content: center; align-items: center; }
+        .album-art-placeholder { width: 140px; height: 140px; background: linear-gradient(135deg, #ffe0b2 0%, #ffcc80 100%); border-radius: 22px; margin: 6px auto 18px auto; display: flex; align-items: center; justify-content: center; font-size: 3.5rem; }
+        .album-art-placeholder::after { content: '🎵'; }
+        .progress-area { margin-top: 12px; display: flex; align-items: center; gap: 8px; font-size: 0.8rem; color: #777; font-weight: bold; }
+        .progress-bar { flex-grow: 1; height: 6px; background: #eee; border-radius: 10px; cursor: pointer; position: relative; }
+        .progress-fill { position: absolute; top: 0; left: 0; height: 100%; width: 0%; background: var(--gold-gradient); border-radius: 10px; }
+
+        .yt-header-row { display: flex; justify-content: space-between; align-items: center; margin-bottom: 10px; }
+        .yt-history-toggle-btn { width: 34px; height: 34px; border-radius: 50%; border: 1.5px solid #444; background: #fff; color: #333; cursor: pointer; display: flex; align-items: center; justify-content: center; font-size: 0.95rem; transition: 0.2s; }
+        .yt-history-toggle-btn:hover, .yt-history-toggle-btn.active { background: var(--primary-red); border-color: var(--primary-red); color: #fff; }
+        .yt-history-panel { background: #f8f9fa; border: 1px solid #e2e2e2; border-radius: 12px; padding: 10px; margin-bottom: 12px; max-height: 180px; overflow-y: auto; text-align: left; }
+        .yt-history-item { display: flex; justify-content: space-between; align-items: center; gap: 8px; padding: 7px 8px; border-bottom: 1px solid #eee; font-size: 0.85rem; cursor: pointer; border-radius: 6px; }
+        .yt-history-item:hover { background: #fff3e0; }
+        .yt-history-item:last-child { border-bottom: none; }
+        .yt-history-title { flex: 1; overflow: hidden; text-overflow: ellipsis; white-space: nowrap; font-weight: 700; color: #333; }
+
+        .theme-grid { display: grid; grid-template-columns: 1fr 1fr; gap: 10px; margin: 15px 0; }
+        .theme-option-btn { display: flex; align-items: center; gap: 10px; padding: 10px; border: 2px solid #eee; border-radius: 14px; background: #fff; cursor: pointer; font-family: 'Nunito', sans-serif; font-weight: 700; font-size: 0.88rem; color: #333; transition: 0.2s; }
+        .theme-option-btn.active { border-color: var(--primary-red); background: #fff8f8; }
+        .theme-swatch { width: 24px; height: 24px; border-radius: 50%; flex-shrink: 0; border: 2px solid #fff; box-shadow: 0 0 0 1px #ccc; }
+        .switch-row { display: flex; justify-content: space-between; align-items: center; padding: 10px 4px; border-top: 1px dashed #eee; font-size: 0.92rem; font-weight: 700; color: #444; }
+
+        #song-toast { position: fixed; top: 12px; left: 50%; transform: translateX(-50%); background: rgba(25, 25, 25, 0.92); color: #fff; padding: 8px 18px; border-radius: 50px; font-size: 0.88rem; font-weight: 600; z-index: 9999; display: none; max-width: 92vw; white-space: nowrap; overflow: hidden; text-overflow: ellipsis; box-shadow: 0 4px 15px rgba(0,0,0,0.35); border: 1px solid rgba(255,255,255,0.2); }
+
+        .shaking { animation: shake 0.45s ease-in-out; }
+        @keyframes shake { 0%, 100% { transform: translateX(0); } 25%, 75% { transform: translateX(-6px); } 50% { transform: translateX(6px); } }
+
+        @media (max-width: 380px) {
+            .countdown { grid-template-columns: repeat(2, 1fr); gap: 10px; }
+            .theme-grid { grid-template-columns: 1fr; }
+        }
+
+        /* CHẾ ĐỘ SIÊU NHẸ (GIẢM RAM TỐI ĐA CHO MÁY YẾU) */
+        html.low-ram-mode #bg-layer {
+            background-image: none !important;
+            background: var(--lowram-bg) !important;
+        }
+        html.low-ram-mode #bg-layer::after {
+            display: none !important;
+        }
+        html.low-ram-mode .glass-card {
+            backdrop-filter: none !important;
+            -webkit-backdrop-filter: none !important;
+            background: rgba(28, 6, 6, 0.88) !important;
+        }
+        html.low-ram-mode *,
+        html.low-ram-mode *::before,
+        html.low-ram-mode *::after {
+            box-shadow: none !important;
+            text-shadow: none !important;
+            animation: none !important;
+            transition: none !important;
+        }
+    </style>
+
+    <script>
+      if (localStorage.getItem('tet_low_ram') === 'true') {
+        document.documentElement.classList.add('low-ram-mode');
+      }
+    </script>
+</head>
+<body>
+
+    <div id="bg-layer"></div>
+    <div id="fireworks-container"></div>
+    <audio id="tet-music" preload="none"></audio>
+    <audio id="firework-sound" src="https://files.catbox.moe/uuc2tf.mp3" preload="none"></audio>
+
+    <div id="song-toast">🎵 Đang phát...</div>
+    <div id="modal-overlay"></div>
+
+    <!-- MODAL TRÌNH PHÁT NHẠC & YOUTUBE -->
+    <div id="music-player-modal" class="app-modal">
+        <div style="display:flex; justify-content:flex-end; position:absolute; top:12px; right:12px;">
+            <button class="ctrl-btn" id="close-player-btn" style="color:#888;"><i class="fas fa-times"></i></button>
+        </div>
+        <div class="album-art-placeholder"></div>
+        <div class="song-info">
+            <h3 class="song-title" id="player-song-title">Tên Bài Hát</h3>
+            <p class="song-artist" id="player-song-artist" style="color:#777; font-size:0.9rem;">Nghệ sĩ</p>
+        </div>
+        <div class="progress-area">
+            <span id="curr-time">0:00</span>
+            <div class="progress-bar" id="progress-bar-container"><div class="progress-fill" id="progress-fill"></div></div>
+            <span id="total-duration">0:00</span>
+        </div>
+        <div class="player-controls">
+            <button class="ctrl-btn" id="shuffle-btn" title="Trộn bài"><i class="fas fa-random"></i></button>
+            <button class="ctrl-btn" id="prev-btn"><i class="fas fa-step-backward"></i></button>
+            <button class="ctrl-btn play-pause-btn" id="main-play-btn"><i class="fas fa-play"></i></button>
+            <button class="ctrl-btn" id="next-btn"><i class="fas fa-step-forward"></i></button>
+            <button class="ctrl-btn" id="repeat-btn" title="Lặp lại"><i class="fas fa-redo"></i></button>
+        </div>
+
+        <hr style="border: 1px dashed #ddd; margin: 20px 0 14px 0;">
+        <div style="text-align: left;">
+            <div class="yt-header-row">
+                <p style="font-size: 0.92rem; font-weight: 800; color: var(--primary-red); margin: 0;">
+                    <i class="fa-brands fa-youtube"></i> Tìm và phát nhạc YouTube
+                </p>
+                <button id="yt-history-btn" class="yt-history-toggle-btn" title="Lịch sử nhạc YouTube">
+                    <i class="fas fa-history"></i>
+                </button>
+            </div>
+
+            <div id="yt-history-panel" class="yt-history-panel" style="display: none;"></div>
+
+            <div style="display: flex; gap: 8px; margin-bottom: 12px;">
+                <input type="text" id="yt-search-input" placeholder="Dán link YouTube hoặc gõ tên bài..." style="flex: 1; min-width: 0; padding: 10px 14px; border-radius: 50px; border: 1px solid #ccc; outline: none; font-family: 'Nunito'; font-size: 0.9rem;">
+                <button id="search-yt-btn" class="game-button" style="padding: 10px 18px; font-size: 0.9rem;"><i class="fas fa-search"></i></button>
+            </div>
+            <div id="yt-iframe-container" style="display: none; border-radius: 14px; overflow: hidden;"></div>
+        </div>
+    </div>
+
+    <!-- MODAL TÙY CHỈNH GIAO DIỆN TẾT -->
+    <div id="theme-modal" class="app-modal">
+        <div style="display:flex; justify-content:space-between; align-items:center; margin-bottom:10px;">
+            <h3 style="color: var(--primary-red); font-size: 1.25rem; font-weight: 900;"><i class="fas fa-palette"></i> Tùy Chỉnh Giao Diện</h3>
+            <button class="ctrl-btn" id="close-theme-btn" style="color:#888;"><i class="fas fa-times"></i></button>
+        </div>
+        <p style="font-size: 0.88rem; color: #666; text-align: left; margin-bottom: 8px;">Chọn sắc màu ngày Tết:</p>
+        <div class="theme-grid">
+            <button class="theme-option-btn active" data-theme="red">
+                <span class="theme-swatch" style="background: linear-gradient(135deg, #D31027, #FDC830);"></span> Đỏ May Mắn
+            </button>
+            <button class="theme-option-btn" data-theme="gold">
+                <span class="theme-swatch" style="background: linear-gradient(135deg, #e65100, #FFD54F);"></span> Vàng Hoa Mai
+            </button>
+            <button class="theme-option-btn" data-theme="pink">
+                <span class="theme-swatch" style="background: linear-gradient(135deg, #c2185b, #ff80ab);"></span> Hồng Hoa Đào
+            </button>
+            <button class="theme-option-btn" data-theme="green">
+                <span class="theme-swatch" style="background: linear-gradient(135deg, #1b5e20, #FDC830);"></span> Xanh Bánh Chưng
+            </button>
+            <button class="theme-option-btn" data-theme="purple" style="grid-column: 1 / -1;">
+                <span class="theme-swatch" style="background: linear-gradient(135deg, #6a1b9a, #FDC830);"></span> Tím Phú Quý (Sang trọng)
+            </button>
+        </div>
+
+        <div class="switch-row">
+            <span>🎆 Hiệu ứng Pháo hoa</span>
+            <input type="checkbox" id="toggle-fireworks-chk" checked style="width:20px; height:20px; cursor:pointer;">
+        </div>
+        <div class="switch-row">
+            <span>🚀 Chế độ Siêu Nhẹ (Giảm RAM cho máy yếu)</span>
+            <input type="checkbox" id="toggle-lowram-chk" style="width:20px; height:20px; cursor:pointer;">
+        </div>
+    </div>
+
+    <div class="main-wrapper">
+        <!-- KHỐI ĐẾM NGƯỢC -->
+        <div class="glass-card" id="hero-card">
+            <button class="theme-corner-btn" id="open-theme-btn" title="Tùy chỉnh giao diện Tết"><i class="fas fa-palette"></i></button>
+
+            <div class="subtitle">🎉 Chào đón Xuân Đinh Mùi 🎉</div>
+            <h1 class="title">Tết Nguyên Đán 2027</h1>
+
+            <div class="date-info-box">
+                Đón Tết Nguyên Đán Đinh Mùi<br>
+                <span class="tet-text-bold">MÙNG 1 TẾT</span>
+                <span style="font-size: clamp(0.85rem, 2.3vw, 1.05rem); color: #666;">(Dương lịch: Thứ Bảy, 06/02/2027)</span>
+            </div>
+
+            <div class="countdown" id="countdown">
+                <div class="time-box"><span id="days">00</span><div class="label">Ngày</div></div>
+                <div class="time-box"><span id="hours">00</span><div class="label">Giờ</div></div>
+                <div class="time-box"><span id="minutes">00</span><div class="label">Phút</div></div>
+                <div class="time-box"><span id="seconds">00</span><div class="label">Giây</div></div>
+            </div>
+
+            <div class="controls">
+                <button class="btn" id="open-player-btn" title="Nghe nhạc Tết"><i class="fas fa-music"></i></button>
+                <button class="btn" id="firework-btn" title="Bắn pháo hoa">🎉</button>
+                <a href="https://www.tiktok.com/@vovantuantv14?_r=1&_t=ZS-91R8d70gLg1" target="_blank" class="tiktok-btn" title="Kênh TikTok">
+                    <i class="fa-brands fa-tiktok"></i> TikTok
+                </a>
+                <button class="btn" onclick="document.getElementById('games-section').scrollIntoView({behavior: 'smooth'})" title="Chơi Game"><i class="fas fa-gamepad"></i></button>
+            </div>
+        </div>
+
+        <!-- KHỐI TRÒ CHƠI -->
+        <div id="games-section">
+            <h2 class="games-title">🌟 Trò Chơi Ngày Tết 🌟</h2>
+
+            <!-- Bầu Cua -->
+            <div class="game-card">
+                <h4>🎲 Bầu Cua Tôm Cá</h4>
+                <p>Bầu cua tôm cá là một trò chơi dân gian kinh điển không thể thiếu mỗi dịp Tết đến xuân về. Với 3 viên xúc xắc in hình 6 linh vật quen thuộc: <b>Bầu, Cua, Tôm, Cá, Gà, Nai</b>, hãy thử vận may đầu năm của bạn ngay tại đây nhé!</p>
+                <div class="game-interaction-area">
+                    <button class="game-button" id="shake-bau-cua">Lắc ngay!</button>
+                    <div class="game-result-area" id="bau-cua-result-area">🎲 🎲 🎲</div>
+                </div>
+            </div>
+
+            <!-- Lô Tô -->
+            <div class="game-card">
+                <h4>🎱 Lô Tô</h4>
+                <p>Lô tô là "đặc sản" tinh thần ngày Tết. Hãy thử vận may của bạn bằng cách kêu các con số ngẫu nhiên từ 1 đến 90 dưới đây!</p>
+                <div class="game-interaction-area">
+                    <button class="game-button" id="call-loto">Kêu Số!</button>
+                    <button class="game-button reset-button" id="reset-loto">Chơi lại</button>
+                    <div class="game-result-area" id="loto-result-area">...</div>
+                </div>
+            </div>
+
+            <!-- Đố Vui -->
+            <div class="game-card">
+                <div class="game-card-header">
+                    <h4>🧠 Đố Vui Ngày Tết</h4>
+                    <button class="mini-pill-btn" id="toggle-leaderboard-btn"><i class="fas fa-trophy"></i> Bảng Xếp Hạng</button>
+                </div>
+                <p>Chinh phục <b>40 câu hỏi (tối đa 1000 điểm)</b> về văn hóa Tết cổ truyền! Giới hạn thời gian trả lời cho mỗi câu từ 1 đến 2 phút.</p>
+
+                <div id="quiz-leaderboard-panel" class="leaderboard-box" style="display: none;">
+                    <h4 style="color: var(--primary-red); margin-bottom: 10px; font-size: 1.1rem;">🏆 Bảng Xếp Hạng Đố Vui</h4>
+                    <div id="quiz-leaderboard-list"></div>
+                </div>
+
+                <div id="quiz-play-panel">
+                    <div id="quiz-setup-panel" class="word-setup-panel">
+                        <p style="font-weight: 800; color: #333; margin-bottom: 6px;">⏱️ Chọn thời gian trả lời cho mỗi câu:</p>
+                        <div class="time-preset-group" id="quiz-time-presets">
+                            <button type="button" class="time-preset-btn" data-qsec="60">1 phút (60s)</button>
+                            <button type="button" class="time-preset-btn selected" data-qsec="90">1.5 phút (90s)</button>
+                            <button type="button" class="time-preset-btn" data-qsec="120">2 phút (120s)</button>
+                        </div>
+                        <button class="game-button" id="start-quiz-btn"><i class="fas fa-play"></i> Bắt Đầu Thi!</button>
+                    </div>
+
+                    <div id="quiz-active-area" style="display: none;">
+                        <div class="quiz-top-controls">
+                            <button type="button" class="mini-pill-btn" id="restart-quiz-setup-btn"><i class="fas fa-redo"></i> Đổi giờ / Chơi lại</button>
+                            <span class="quiz-timer-badge" id="quiz-timer-badge">⏱️ 01:30</span>
+                        </div>
+
+                        <div class="quiz-header">
+                            <span class="quiz-score" id="quiz-score">Điểm: 0 / 1000</span>
+                            <span style="font-weight: 700; color: #777;" id="quiz-progress">Câu 1/40</span>
+                        </div>
+                        <div class="quiz-progress-bar"><div class="quiz-progress-fill" id="quiz-progress-fill"></div></div>
+                        <div id="quiz-badge-container"></div>
+
+                        <div style="background: #fff; padding: clamp(14px, 3vw, 20px); border-radius: 15px; border: 2px solid #eee; margin-bottom: 16px;">
+                            <div id="quiz-question">Đang tải...</div>
+                            <div id="quiz-options" class="quiz-options"></div>
+                            <div id="quiz-feedback" style="margin-top: 14px;"></div>
+                        </div>
+
+                        <div style="text-align: right;">
+                            <button class="game-button" id="next-quiz-btn" style="display: none;">Câu Tiếp Theo <i class="fas fa-arrow-right"></i></button>
+                        </div>
+                    </div>
+                </div>
+            </div>
+
+            <!-- Nối Chữ -->
+            <div class="game-card">
+                <div class="game-card-header">
+                    <h4>🗣️ Nối Chữ Ngày Tết</h4>
+                    <span id="word-timer-badge" class="word-timer-badge">⏳ --:--</span>
+                </div>
+                <p>Đấu trí nối từ ghép <b>đúng 2 chữ</b> theo 3 chủ đề: <b>Tết, Gia đình, Món ăn</b>. Mỗi lần nối được từ hợp lệ (không tục tĩu), bạn được <b>+30 giây</b>!</p>
+
+                <div style="margin-bottom: 14px; display: flex; justify-content: center; flex-wrap: wrap; gap: 8px;">
+                    <button class="topic-btn selected" onclick="selectTopic('tet', this)">🧧 Tết</button>
+                    <button class="topic-btn" onclick="selectTopic('family', this)">👨‍👩‍👧‍👦 Gia đình</button>
+                    <button class="topic-btn" onclick="selectTopic('food', this)">🍲 Món ăn</button>
+                </div>
+
+                <div id="word-setup-panel" class="word-setup-panel">
+                    <p style="font-weight: 800; color: #333; margin-bottom: 6px;">⏱️ Chọn thời gian cho ván chơi:</p>
+                    <div class="time-preset-group" id="word-time-presets">
+                        <button type="button" class="time-preset-btn selected" data-sec="60">1 phút</button>
+                        <button type="button" class="time-preset-btn" data-sec="120">2 phút</button>
+                        <button type="button" class="time-preset-btn" data-sec="300">5 phút</button>
+                        <button type="button" class="time-preset-btn" data-sec="custom">Tùy chỉnh</button>
+                    </div>
+                    <div id="word-custom-time-box" style="display: none; margin-bottom: 14px;">
+                        <input type="number" id="word-custom-minutes" min="1" max="60" value="3" style="width: 90px; padding: 7px 12px; border-radius: 10px; border: 2px solid #ccc; font-family: 'Nunito'; font-weight: 700; text-align: center;">
+                        <span style="font-weight: 700; color: #555;"> phút</span>
+                    </div>
+                    <button class="game-button" id="start-word-game-btn"><i class="fas fa-play"></i> Bắt Đầu Chơi!</button>
+                </div>
+
+                <div id="word-play-area" style="display: none;">
+                    <div id="word-chain-box" class="word-chain-box"></div>
+                    <div class="word-input-row">
+                        <input type="text" id="word-input" class="word-input" placeholder="Nhập từ nối tiếp..." onkeypress="if(event.key === 'Enter') sendWord()">
+                        <button class="game-button" onclick="sendWord()">Gửi</button>
+                        <button class="game-button reset-button" onclick="resetWordGame()" title="Chọn lại thời gian / Chơi lại"><i class="fas fa-redo"></i></button>
+                    </div>
+                </div>
+            </div>
+        </div>
+    </div>
+
+    <noscript><iframe src="https://www.googletagmanager.com/ns.html?id=GTM-NRWDSGZ9" height="0" width="0" style="display:none;visibility:hidden"></iframe></noscript>
+
+    <script src="http://www.demnguoctet.lovestoblog.com/js/data.js?v=6"></script>
+</body>
+</html>

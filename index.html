@@ -577,5 +577,28 @@
 
     <script src="/data.js?v=6"></script>
     <script src="/game.js?v=6"></script>
+    <!-- Dán đoạn này ngay trên thẻ </body> -->
+<script>
+window.addEventListener('DOMContentLoaded', () => {
+    const audioPlayer = document.querySelector('audio');
+    
+    const enableAutoplay = () => {
+        if (audioPlayer && audioPlayer.paused) {
+            if (!audioPlayer.src && typeof playlist !== 'undefined' && playlist.length > 0) {
+                audioPlayer.src = playlist[0].url;
+            }
+            
+            audioPlayer.play().then(() => {
+                document.removeEventListener('click', enableAutoplay);
+                document.removeEventListener('touchstart', enableAutoplay);
+            }).catch(() => {});
+        }
+    };
+
+    enableAutoplay();
+    document.addEventListener('click', enableAutoplay);
+    document.addEventListener('touchstart', enableAutoplay);
+});
+</script>
 </body>
 </html>

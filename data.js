@@ -1,6 +1,6 @@
 // --- DỮ LIỆU ÂM NHẠC ---
 const playlist = [
-    { title: "Đón Xuân", artist: "Trayde X Mien Mien", url: "https://files.catbox.moe/nr2lx6.mp3" },
+    { title: "Đón Xuân", artist: "Trayde X Mien Mien", url: "https://nnb4.github.io/donxuan.mp3" },
     { title: "Tết Đong Đầy", artist: "Khoa Nguyễn", url: "https://files.catbox.moe/nr2lx6.mp3" },
     { title: "Tết Bình An", artist: "Hana Cẩm Tiên", url: "https://files.catbox.moe/68h45e.mp3" },
     { title: "Ngày Xuân Long Phụng Sum Vầy", artist: "Quang Huy × Boy phố Remix", url: "https://files.catbox.moe/zh6i9o.mp3" },
